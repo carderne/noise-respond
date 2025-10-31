@@ -1,7 +1,7 @@
 // Service Worker for Noise Respond PWA
 // Caches all assets for complete offline functionality
 
-const CACHE_NAME = "noise-respond-v1";
+const CACHE_NAME = "noise-respond-v3";
 
 // List of all files to cache for offline use
 const FILES_TO_CACHE = [

@@ -9,7 +9,7 @@ test.describe('Noise Respond App', () => {
         }
 
         // Navigate to the app
-        await page.goto(`file://${__dirname}/index.html`);
+        await page.goto('http://localhost:8080/');
     });
 
     test('should display the page with Activate button', async ({ page }) => {
